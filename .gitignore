@@ -1,2 +1,9 @@
-*.txt
+BackEnd/darkweb/
+BackEnd/.venv/
+BackEnd/venv/
+**/__pycache__/
 .env
+.env.*
+**/.env
+**/.env.*
+*.pyc
